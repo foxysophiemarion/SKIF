@@ -1,0 +1,153 @@
+.footer {
+	background-color: $primaryBG;
+	@include adaptiveValue("padding-top", 72, 32);
+	@include adaptiveValue("padding-bottom", 72, 32);
+	&__container {
+	}
+
+	&__body {
+	}
+
+	&__item {
+	}
+
+	&__logo {
+		margin-bottom: 20px;
+	}
+
+	&__menu {
+		color: #fff;
+	}
+
+	&__column {
+	}
+}
+.menu-footer {
+	&__icon {
+	}
+
+	&__body {
+	}
+
+	&__list {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	&__item {
+	}
+
+	&__link {
+		font-size: 28px;
+		@include adaptiveValue("font-size", 28, 14, 1, 1920, 991.98);
+		@include adaptiveValue("font-size", 28, 18, 1, 991.98, 320);
+		position: relative;
+		display: inline-block;
+		overflow: hidden;
+		& > span {
+			display: inline-block;
+			transition:
+				transform 0.3s ease-out,
+				opacity 0.3s ease-out;
+			transform: translateY(0);
+			opacity: 1;
+		}
+
+		&::after {
+			content: attr(data-text);
+			position: absolute;
+			left: 0;
+			top: 0;
+			width: 100%;
+			color: $buttonColor;
+			transform: translateY(100%);
+			transition:
+				transform 0.3s ease-out,
+				opacity 0.3s ease-out;
+			opacity: 0;
+		}
+
+		@media (any-hover: hover) {
+			&:hover > span {
+				transform: translateY(-100%);
+				opacity: 0;
+			}
+
+			&:hover::after {
+				transform: translateY(0);
+				opacity: 1;
+			}
+		}
+	}
+}
+
+.footer-links {
+	grid-template-columns: repeat(10, 1fr);
+	@media (max-width: toEm($tablet)) {
+		grid-template-columns: repeat(12, 1fr);
+	}
+	&__item {
+		border-radius: 12px;
+		display: flex;
+		gap: 4px;
+		flex-direction: column;
+		color: #fff;
+		background-color: $secondBG;
+		transition: background-color 0.3s;
+		@include adaptiveValue("padding", 20, 10);
+		@media (any-hover: hover) {
+			&:hover {
+				background-color: $buttonColor;
+				& .footer-links__subtext {
+					color: #fff;
+				}
+				& .footer-links__icon {
+					transform: rotate(45deg);
+				}
+			}
+		}
+	}
+
+	&__text {
+		font-size: 20px;
+		@include adaptiveValue("font-size", 20, 16, 1, 1920, 991.98);
+		@include adaptiveValue("font-size", 20, 16, 1, 991.98, 320);
+		font-weight: 600;
+		transition: transform 0.3s;
+	}
+	&__subtext {
+		@include adaptiveValue("font-size", 18, 12, 1, 1920, 991.98);
+		@include adaptiveValue("font-size", 18, 14, 1, 991.98, 320);
+		flex: 1 1 auto;
+		color: $textColor;
+		transition: color 0.3s;
+	}
+	&__icon {
+		transition: transform 0.3s;
+		align-self: flex-end;
+	}
+}
+
+.bottom-footer {
+	color: #fff;
+	grid-template-columns: repeat(10, 1fr);
+	@include adaptiveValue("font-size", 18, 14);
+	a {
+		transition: color 0.3s;
+		@media (any-hover: hover) {
+			&:hover {
+				color: $buttonColor;
+			}
+		}
+	}
+	@media (max-width: toEm($mobile)) {
+		grid-template-columns: repeat(12, 1fr);
+	}
+	&__right {
+		text-align: right;
+		@media (max-width: toEm($mobile)) {
+			text-align: left;
+		}
+	}
+}

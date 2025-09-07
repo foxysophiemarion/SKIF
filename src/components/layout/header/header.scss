@@ -1,0 +1,106 @@
+.header {
+	padding: 20px 0;
+	&__container {
+	}
+
+	&__body {
+		display: flex;
+		gap: 16px;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	&__logo {
+		flex: 0 1 10%;
+		@media (max-width: toEm($tablet)) {
+			flex: 0 1 25%;
+		}
+		@media (max-width: toEm($mobile)) {
+			flex: none;
+		}
+	}
+
+	&__contacts {
+		flex: 0 1 30%;
+		@media (max-width: toEm($mobile)) {
+			flex: none;
+		}
+	}
+
+	&__menu {
+		flex: 0 1 50%;
+		@media (max-width: toEm($mobile)) {
+			flex: none;
+		}
+	}
+}
+.contacts-header {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+	@include adaptiveValue("gap", 40, 16, 1, 1920, 991.98);
+	@include adaptiveValue("gap", 12, 12, 1, 991.98, 767.98);
+	@include adaptiveValue("gap", 24, 16, 1, 767.98, 320);
+	@media (max-width: toEm($tablet)) {
+		flex-direction: column;
+		align-items: start;
+	}
+	@media (max-width: toEm($mobile)) {
+		text-align: center;
+		align-items: center;
+	}
+	&__column {
+		display: flex;
+		gap: 4px;
+		flex-direction: column;
+		@media (max-width: toEm($mobile)) {
+			gap: 16px;
+		}
+	}
+
+	&__link {
+		font-size: 16px;
+		transition: color 0.3s;
+		@include adaptiveValue("font-size", 16, 14, 1, 1920, 991.98);
+		@include adaptiveValue("font-size", 14, 12, 1, 991.98, 767.98);
+		@include adaptiveValue("font-size", 18, 16, 1, 767.98, 320);
+		@media (any-hover: hover) {
+			&:hover {
+				color: $buttonColor;
+			}
+		}
+	}
+
+	&__icons {
+		display: flex;
+		@include adaptiveValue("gap", 20, 16);
+	}
+
+	&__item {
+		border-radius: 50%;
+		background-color: $cardBG;
+		width: 48px;
+		@include adaptiveValue("width", 48, 32, 1, 1920, 991.98);
+		@include adaptiveValue("width", 32, 24, 1, 991.98, 767.98);
+		aspect-ratio: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transition: background-color 0.3s;
+		@media (any-hover: hover) {
+			&:hover {
+				background-color: $buttonColor;
+				&::before {
+					color: #fff;
+				}
+			}
+		}
+		&::before {
+			transition: color 0.3s;
+			font-size: 24px;
+			@include adaptiveValue("font-size", 24, 16, 1, 1920, 991.98);
+			@include adaptiveValue("font-size", 18, 16, 1, 991.98, 767.98);
+			color: $textColor;
+		}
+	}
+}

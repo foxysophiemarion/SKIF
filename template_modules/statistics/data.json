@@ -1,0 +1,20 @@
+{
+  "statistics": {
+    "sessions": [
+      {
+        "date": "21.08.2025",
+        "start": 1755763920334,
+        "end": 1755768358065
+      }
+    ],
+    "files": [
+      "wa.svg",
+      "tg.svg",
+      "arrow-right.svg",
+      "vk.svg",
+      "arrow-left.svg",
+      "arrow-diagonal.svg",
+      "spritemap.scss"
+    ]
+  }
+}

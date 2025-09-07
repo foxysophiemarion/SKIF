@@ -1,0 +1,67 @@
+//<INPUT>
+// Сниппет (HTML): inp
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+}
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:focus {
+	box-shadow: none inset;
+	background: none !important;
+	background-color: transparent !important;
+	transition: background-color 5000s ease-out 0s;
+}
+@media screen and (-webkit-min-device-pixel-ratio: 0) {
+	input:-webkit-autofill {
+		background-color: transparent !important;
+		-webkit-box-shadow: none inset;
+		background: none !important;
+	}
+}
+.input {
+	outline: none !important;
+	width: 100%;
+	display: block;
+	background-color: $cardBG;
+	caret-color: inherit;
+	padding: 12px 20px;
+	border-radius: 8px;
+	border: 1px solid #000;
+	transition: border-color 0.3s;
+	&.--form-focus {
+	}
+	&.--form-error {
+		color: $buttonColor;
+		border-color: $buttonColor;
+		&::placeholder {
+			color: $buttonColor;
+		}
+	}
+	&::placeholder {
+		color: #717171;
+	}
+	&:focus {
+		border-color: $buttonColor;
+	}
+}
+.input[placeholder]:not([data-fls-placeholder-nohiden]) {
+	&::placeholder {
+		transition: opacity 0.3s;
+	}
+	&:focus::placeholder {
+		opacity: 0;
+	}
+}
+textarea.input {
+	min-height: 170px;
+	resize: none;
+	overflow: hidden;
+}

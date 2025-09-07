@@ -1,0 +1,55 @@
+//<BUTTONS (a.btn+tab)>
+// Сниппет (HTML): btn
+
+.button {
+	position: relative;
+	@include adaptiveValue("padding", 20, 10);
+	display: flex;
+	flex-direction: column;
+	border: 1px solid $borderColor;
+	border-radius: 8px;
+	transition: border-color 0.3s;
+	@media (any-hover: hover) {
+		&:hover &__title {
+			p {
+				color: $buttonColor;
+				transform: scale(1.1) translate(4%);
+			}
+			span {
+				&::before {
+					color: $buttonColor;
+					transform: rotate(45deg);
+				}
+			}
+		}
+		&:hover {
+			border-color: $buttonColor;
+		}
+	}
+	&__title {
+		flex: 1 1 auto;
+		font-weight: 600;
+		@include adaptiveValue("font-size", 20, 16);
+		@include adaptiveValue("margin-bottom", 24, 16);
+		p {
+			transition:
+				color 0.3s,
+				transform 0.3s;
+		}
+		span {
+			&::before {
+				transition:
+					transform 0.3s,
+					color 0.3s;
+				@include adaptiveValue("top", 20, 10);
+				@include adaptiveValue("right", 20, 10);
+				position: absolute;
+			}
+		}
+	}
+
+	&__text {
+		@include adaptiveValue("font-size", 18, 14);
+		color: $textColor;
+	}
+}

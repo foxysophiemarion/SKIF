@@ -1,0 +1,151 @@
+.menu {
+	// .menu__icon
+	&__icon {
+	}
+	// .menu__body
+	&__body {
+		@media (max-width: toEm($mobile)) {
+			position: fixed;
+			width: 100%;
+			height: 100dvb;
+			left: 100%;
+			top: 0;
+			overflow: auto;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			transition: left 0.3s;
+			background-color: #fff;
+			[data-fls-menu-open] & {
+				left: 0;
+				gap: 32px;
+				flex-direction: column;
+			}
+		}
+	}
+	// .menu__list
+	&__list {
+		display: flex;
+		font-size: 16px;
+		gap: 40px;
+		@include adaptiveValue("gap", 40, 16, 1, 1920, 991.98);
+		@include adaptiveValue("gap", 24, 16, 1, 991.98, 767.98);
+		@include adaptiveValue("gap", 24, 16, 1, 767.98, 320);
+		@include adaptiveValue("font-size", 16, 14, 1, 1920, 991.98);
+		@include adaptiveValue("font-size", 14, 12, 1, 991.98, 767.98);
+		@include adaptiveValue("font-size", 18, 16, 1, 767.98, 320);
+		@media (max-width: toEm($mobile)) {
+			flex-direction: column;
+			text-align: center;
+		}
+	}
+	// .menu__item
+	&__item {
+	}
+	// .menu__link
+	&__link {
+		white-space: nowrap;
+		position: relative;
+		font-weight: 600;
+		display: inline-block;
+		color: inherit;
+		text-decoration: none;
+		overflow: hidden;
+
+		& > span {
+			display: inline-block;
+			transition:
+				transform 0.3s ease-out,
+				opacity 0.3s ease-out;
+			transform: translateY(0);
+			opacity: 1;
+		}
+
+		&::after {
+			content: attr(data-text);
+			position: absolute;
+			left: 0;
+			top: 0;
+			width: 100%;
+			color: $buttonColor;
+			transform: translateY(100%);
+			transition:
+				transform 0.3s ease-out,
+				opacity 0.3s ease-out;
+			opacity: 0;
+		}
+
+		@media (any-hover: hover) {
+			&:hover > span {
+				transform: translateY(-100%);
+				opacity: 0;
+			}
+
+			&:hover::after {
+				transform: translateY(0);
+				opacity: 1;
+			}
+		}
+	}
+	&__logo {
+		@media (min-width: toEm($mobile)) {
+			display: none;
+		}
+	}
+}
+
+//Burger Icon
+.icon-menu {
+	display: none;
+	@media (max-width: toEm($mobile)) {
+		display: block;
+		position: relative;
+		width: toRem(30);
+		height: toRem(18);
+		z-index: 5;
+		@media (any-hover: none) {
+			cursor: default;
+		}
+		span,
+		&::before,
+		&::after {
+			content: "";
+			transition: all 0.3s ease 0s;
+			right: 0;
+			position: absolute;
+			height: 2px;
+			background-color: $secondBG;
+		}
+		span {
+			width: 75%;
+		}
+		&::before {
+			width: 100%;
+			top: 0;
+		}
+		&::after {
+			width: 50%;
+			bottom: 0;
+		}
+		span {
+			top: calc(50% - 1px);
+		}
+		[data-fls-menu-open] & {
+			span {
+				width: 0;
+			}
+			&::before,
+			&::after {
+				width: 100%;
+			}
+			&::before {
+				top: calc(50% - 1px);
+				transform: rotate(-45deg);
+			}
+			&::after {
+				bottom: calc(50% - 1px);
+				transform: rotate(45deg);
+			}
+		}
+	}
+}

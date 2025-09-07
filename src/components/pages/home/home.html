@@ -1,0 +1,312 @@
+<script type="module" src="@components/pages/home/home.js"></script>
+<link rel="stylesheet" href="@components/pages/home/home.scss">
+
+<main class="pages page--home">
+	<section class="pages__top top-page">
+		<div class="top-page__container">
+			<div data-fls-grid class="top-page__row">
+				<h1 data-fls-grid-col="6" data-fls-grid-col-tablet="12" class="top-page__title title">
+					ПРОИЗВОДСТВО<br>МОДУЛЬНЫХ ЗДАНИЙ<br> И ВАГОН-ДОМОВ
+				</h1>
+				<div data-fls-grid-col="6" data-fls-grid-col-tablet="12" class="top-page__navigation">
+					<a data-fls-button href="#" class="top-page__button button">
+						<div class="button__title">
+							<p>Пригласить на тендер</p><span class="--icon-arrow-diagonal"></span>
+						</div>
+						<p class="button__text">Мы рассмотрим ваши документы и дадим ответ в течение часа</p>
+					</a>
+					<a data-fls-popup-link="feedback" data-fls-scrollto-header data-fls-button href="#"
+						class="top-page__button button">
+						<div class="button__title">
+							<p>Оставить заявку</p><span class="--icon-arrow-diagonal"></span>
+						</div>
+						<p class="button__text">Оставьте заявку и мы свяжемся с вами в удобное для вас время</p>
+					</a>
+				</div>
+			</div>
+			<!-- Оболочка слайдера -->
+			<div data-fls-slider class="top-page__slider swiper">
+				<!-- Часть слайдера, которая движется -->
+				<div data-fls-gallery class="top-page__wrapper swiper-wrapper">
+					<!-- Слайд -->
+					<a href="@img/banner01.png" class="top-page__slide swiper-slide">
+						<img class="top-page__image ibg" src="@img/banner01.png" alt="Изображение">
+					</a>
+					<a href="@img/banner02.jpg" class="top-page__slide swiper-slide">
+						<img class="top-page__image ibg" src="@img/banner02.jpg" alt="Изображение">
+					</a>
+					<a href="@img/banner03.jpg" class="top-page__slide swiper-slide">
+						<img class="top-page__image ibg" src="@img/banner03.jpg" alt="Изображение">
+					</a>
+				</div>
+				<button type="button" class="swiper-button-prev --icon-arrow-left"></button>
+				<button type="button" class="swiper-button-next --icon-arrow-right"></button>
+			</div>
+		</div>
+	</section>
+	<section class="pages__about about">
+		<div class="about__container">
+			<div data-fls-grid="" class="about__row">
+				<h2 data-fls-grid-col="8" data-fls-grid-col-tablet="12" class="about__title title"><span>01 — О нас</span>МЫ
+					ЗАНИМАЕМСЯ ПРОИЗВОДСТВОМ,
+					ДОСТАВКОЙ, УСТАНОВКОЙ И
+					ОБСЛУЖИВАНИЕМ
+					МОДУЛЬНЫХ
+					ЗДАНИЙ И ВАГОН-ДОМОВ</h2>
+				<p data-fls-grid-col="4" data-fls-grid-col-tablet="12" class="about__description description">Наши здания
+					быстро устанавливаются и
+					демонтируются.<br>Нас выбирают те, кому
+					важна гибкость и мобильность.<br>Наши строения применимы повсюду - от строительного сектора до
+					нефтегазовой
+					промышленности</p>
+			</div>
+			<div data-fls-grid class="about__gallery gallery-about">
+				<!-- Оболочка слайдера -->
+				<div data-fls-grid-col="12" data-fls-slider class="gallery-about__slider swiper">
+					<!-- Часть слайдера, которая движется -->
+					<div data-fls-gallery class="gallery-about__wrapper swiper-wrapper">
+						<!-- Слайд -->
+						<a href="@img/about01.png" class="gallery-about__slide swiper-slide"><img
+								class="gallery-about__image ibg" src="@img/about01.png" alt="Изображение"></a>
+						<a href="@img/about02.jpg" class="gallery-about__slide swiper-slide"><img
+								class="gallery-about__image ibg" src="@img/about02.jpg" alt="Изображение"></a>
+						<a href="@img/about03.jpg" class="gallery-about__slide swiper-slide"><img
+								class="gallery-about__image ibg" src="@img/about03.jpg" alt="Изображение"></a>
+					</div>
+					<button type="button" class="swiper-button-prev --icon-arrow-left"></button>
+					<button type="button" class="swiper-button-next --icon-arrow-right"></button>
+				</div>
+				<a data-fls-grid-col="4" data-fls-grid-col-tablet="6" data-fls-grid-col-mobile="12" data-fls-button href="#"
+					class="about__button button">
+					<div class="button__title">
+						<p>Перейти в каталог</p><span class="--icon-arrow-diagonal"></span>
+					</div>
+					<p class="button__text">Узнайте больше о процессах<br> производства, доставки и установке </p>
+				</a>
+			</div>
+		</div>
+	</section>
+	<section class="pages__advantages advantages">
+		<div class="advantages__container">
+			<h2 class="advantages__title title"><span>02 — Наши преимущества</span>ПОЧЕМУ ВЫБИРАЮТ НАС</h2>
+			<div data-fls-grid class="advantages__body">
+				<div data-fls-grid-col="3" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+					class="advantages__item item-advantages">
+					<h5 class="item-advantages__title">Комплексный подход</h5>
+					<div class="item-advantages__image">
+						<img src="@img/adv01.png" alt="Изображение">
+					</div>
+					<p class="item-advantages__text">Выполняем полный цикл работ: изготовление, доставка, сборка, техническое
+						обеспечение, гарантийное обслуживание</p>
+				</div>
+				<div data-fls-grid-col="3" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+					class="advantages__item item-advantages">
+					<h5 class="item-advantages__title">Сертификация</h5>
+					<div class="item-advantages__image">
+						<img src="@img/adv02.png" alt="Изображение">
+					</div>
+					<p class="item-advantages__text">Каждый проект соответствует высочайшим стандартам безопасности и
+						комфорта, обеспечивая долговечную эксплуатацию</p>
+				</div>
+				<div data-fls-grid-col="3" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+					class="advantages__item item-advantages">
+					<h5 class="item-advantages__title">Удобные формы оплаты</h5>
+					<div class="item-advantages__image">
+						<img src="@img/adv03.png" alt="Изображение">
+					</div>
+					<p class="item-advantages__text">Доступен наличный и безналичный расчет, также вы можете приобрести дома
+						на правах аренды или лизинга</p>
+				</div>
+				<div data-fls-grid-col="3" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+					class="advantages__item item-advantages">
+					<h5 class="item-advantages__title">Сделаем под бренд</h5>
+					<div class="item-advantages__image">
+						<img src="@img/adv04.png" alt="Изображение">
+					</div>
+					<p class="item-advantages__text">Нанесем на вагон-дома и модули логотип вашей компании и окрасим их в
+						фирменные цвета</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="pages__catalog catalog">
+		<div class="catalog__container">
+			<h2 class="catalog__title title"><span>03 — Каталог</span>ПРОИЗВОДИМ И ПОСТАВЛЯЕМ</h2>
+			<div data-fls-grid class="catalog__body">
+				<div data-fls-grid-col="4" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+					class="catalog__item item-catalog">
+					<h6 class="item-catalog__title">Вагон-дома</h6>
+					<div class="item-catalog__image"><img src="@img/catalog01.png" alt="Изображение"></div>
+					<p class="item-catalog__description">Передвижные здания для временного проживания и работы в условиях
+						сложных ландшафтно-климатических условий</p>
+					<a data-fls-button href="#" class="item-catalog__button">Заказать</a>
+				</div>
+				<div data-fls-grid-col="4" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+					class="catalog__item item-catalog">
+					<h6 class="item-catalog__title">Модульные здания</h6>
+					<div class="item-catalog__image"><img src="@img/catalog02.png" alt="Изображение"></div>
+					<p class="item-catalog__description">Здания, сконструированные из отдельных блоков или модулей,
+						изготовленных в заводских условиях с последующей сборкой на месте</p>
+					<a data-fls-button href="#" class="item-catalog__button">Заказать</a>
+				</div>
+				<div data-fls-grid-col="4" data-fls-grid-col-tablet="12" class="catalog__item item-catalog">
+					<h6 class="item-catalog__title">Блок-контейнеры</h6>
+					<div class="item-catalog__image"><img src="@img/catalog03.png" alt="Изображение"></div>
+					<p class="item-catalog__description">Идеально подходят для многочисленных транспортировок в местах, где
+						невозможно возведение постоянного строения</p>
+					<a data-fls-button href="#" class="item-catalog__button">Заказать</a>
+				</div>
+			</div>
+			<div class="catalog__category category-catalog">
+				<h3 class="category-catalog__title title">КАТЕГОРИИ ВАГОН-ДОМОВ</h3>
+				<div class="category-catalog__body">
+					<div data-fls-grid data-fls-tabs data-fls-tabs data-fls-tabs-animate class="category-catalog__tabs tabs">
+						<nav data-fls-grid data-fls-grid-col="4" data-fls-grid-col-tablet="12" data-fls-tabs-titles
+							class="tabs__navigation">
+							<button data-fls-grid-col="12" data-fls-grid-col-tablet="4" data-fls-grid-col-mobile="12"
+								type="button" class="tabs__title --tab-active">
+								<span class="tabs__title--big">На шасси</span>
+								<span class="tabs__title--min">Удобный мобильный пункт на колесах, который легко выдержит частые
+									переезды с места на место без потери функциональности</span>
+							</button>
+							<button data-fls-grid-col="12" data-fls-grid-col-tablet="4" data-fls-grid-col-mobile="12"
+								type="button" class="tabs__title">
+								<span class="tabs__title--big">На раме</span>
+								<span class="tabs__title--min">Базовое исполнение вагон-домов, могут устанавливаться на шасси
+									или сани, либо использоваться в рамном исполнении</span>
+							</button>
+							<button data-fls-grid-col="12" data-fls-grid-col-tablet="4" data-fls-grid-col-mobile="12"
+								type="button" class="tabs__title">
+								<span class="tabs__title--big">На санях</span>
+								<span class="tabs__title--min">Практичное решение для эксплуатации в суровых погодных условиях.
+									Конструкция полозьев позволяет избежать деформации днища и размораживания грунта под
+									зданием</span>
+							</button>
+							<a data-fls-dynamic=".category-catalog__tabs,991.98" data-fls-grid-col="12" data-fls-button
+								href="#" class="tabs__button button">
+								<div class="button__title">
+									<p>Перейти в каталог</p><span class="--icon-arrow-diagonal"></span>
+								</div>
+								<p class="button__text">Узнайте больше о процессах<br> производства, доставки и установке </p>
+							</a>
+						</nav>
+						<div data-fls-grid-col="8" data-fls-grid-col-tablet="12" data-fls-tabs-body class="tabs__content">
+							<div class="tabs__body">
+								<img src="@img/category01.png" alt="Изображение">
+							</div>
+							<div class="tabs__body">
+								<img src="@img//category02.png" alt="Изображение">
+							</div>
+							<div class="tabs__body">
+								<img src="@img//category03.png" alt="Изображение">
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+	<section class="pages__delivery delivery">
+		<div class="delivery__container">
+			<h2 class="delivery__title title"><span>04 — Оплата и доставка</span>КОНКУРЕНТНЫЕ ЦЕНЫ<br>ДОСТАВКА ПО РОССИИ
+				И СНГ</h2>
+			<div class="delivery__description description">
+				<p>Мы предлагаем решения под ключ и работаем напрямую с
+					заводом-производителем. Эти факторы позволяют устанавливать конкурентные цены и радовать наших клиентов
+				</p>
+				<p>Доставку осуществляем по всей территории России и СНГ, для уточнения условий доставки оставьте заявку</p>
+			</div>
+			<div class="delivery__map map-delivery">
+				<div class="map-delivery__body">
+					<span data-fls-tippy-content="Россия" data-tippy-placement="right"></span>
+					<span data-fls-tippy-content="Беларусь" data-tippy-placement="right"></span>
+					<span data-fls-tippy-content="Казахстан" data-tippy-placement="right"></span>
+					<span data-fls-tippy-content="Кыргызстан" data-tippy-placement="right"></span>
+					<span data-fls-tippy-content="Азербайджан" data-tippy-placement="right"></span>
+					<span data-fls-tippy-content="Таджикистан" data-tippy-placement="right"></span>
+					<span data-fls-tippy-content="Туркменистан" data-tippy-placement="right"></span>
+				</div>
+				<img src="@img/sngmap.svg" alt="Изображение">
+			</div>
+		</div>
+	</section>
+	<section class="pages__partners partners">
+		<div class="partners__container">
+			<h2 class="partners__title title"><span>05 — Наши клиенты</span>ГОРДИМСЯ ОКАЗАННЫМ ДОВЕРИЕМ</h2>
+			<!-- Оболочка слайдера -->
+			<div data-fls-slider class="partners__slider swiper">
+				<!-- Часть слайдера, которая движется -->
+				<div data-fls-gallery class="partners__wrapper swiper-wrapper">
+					<!-- Слайд -->
+					<a href="@img/slide01.png" class="partners__slide swiper-slide"><img class="partners__image ibg"
+							src="@img/slide01.png" alt="Изображение"></a>
+					<a href="@img/slide02.jpg" class="partners__slide swiper-slide"><img class="partners__image ibg"
+							src="@img/slide02.jpg" alt="Изображение"></a>
+					<a href="@img/slide03.png" class="partners__slide swiper-slide"><img class="partners__image ibg"
+							src="@img/slide03.png" alt="Изображение"></a>
+					<a href="@img/slide04.png" class="partners__slide swiper-slide"><img class="partners__image ibg"
+							src="@img/slide04.png" alt="Изображение"></a>
+				</div>
+				<button type="button" class="swiper-button-prev --icon-arrow-left"></button>
+				<button type="button" class="swiper-button-next --icon-arrow-right"></button>
+			</div>
+			<div data-fls-marquee class="partners__running running-line">
+				<div class="running-line__item"><img src="@img/logos/01.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/02.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/03.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/04.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/05.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/06.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/07.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/08.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/09.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/10.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/11.svg" alt="Изображение"></div>
+				<div class="running-line__item"><img src="@img/logos/12.svg" alt="Изображение"></div>
+			</div>
+		</div>
+	</section>
+	<section class="pages__feedback feedback">
+		<div class="feedback__container">
+
+			<div data-fls-grid class="feedback__body">
+				<div data-fls-grid-col="5" data-fls-grid-col-tablet="6" data-fls-grid-col-mobile="12"
+					class="feedback__column">
+					<h2 class="feedback__title title"><span>06 — Коммерческое предложение</span>ОСТАВЛЯЙТЕ ЗАЯВКУ СЕЙЧАС</h2>
+					<div class="feedback__description description">
+						Оставьте контактную информацию и мы свяжемся с вами,<br> чтобы обсудить условия и ответить на ваши
+						вопросы
+					</div>
+					<form data-fls-popup-message="popup" class="feedback__form form" data-fls-form="dev"
+						data-fls-form-popup="popup" method="POST" action="php/sendmail" method="POST">
+						<div data-fls-grid class="form__body">
+							<label data-fls-grid-col="6" data-fls-grid-col-small="12">
+								<span class="form__text">Имя</span>
+								<input data-fls-input autocomplete="off" type="text" name="form[name]" data-error="Ошибка"
+									placeholder="Имя" class="form__input input">
+							</label>
+							<label data-fls-grid-col="6" data-fls-grid-col-small="12">
+								<span class="form__text">Номер телефона</span>
+								<input required data-fls-input data-fls-input-mask="+7(999) 999-9999" autocomplete="off"
+									type="text" name="form[phone]" data-error="Ошибка" placeholder="Номер телефона"
+									class="form__input input">
+							</label>
+							<label data-fls-grid-col="12" data-fls-grid-row="3">
+								<span class="form__text">Комментарий</span>
+								<textarea data-fls-input autocomplete="off" name="form[comment]" placeholder="Комментарий"
+									data-error="Ошибка" class="form__input input"></textarea>
+							</label>
+							<button data-fls-grid-col="5" data-fls-grid-col-tablet="6" data-fls-grid-col-small="12"
+								type="submit" class="form__button button">Оставить заявку</button>
+						</div>
+					</form>
+				</div>
+				<div data-fls-grid-col="7" data-fls-grid-col-tablet="6" data-fls-grid-col-mobile="12"
+					class="feedback__cover"><img class="feedback__image ibg" src="@img/feedback.png" alt="Изображение">
+				</div>
+			</div>
+		</div>
+	</section>
+	<include src="@components/layout/popup/popup.html"></include>
+</main>

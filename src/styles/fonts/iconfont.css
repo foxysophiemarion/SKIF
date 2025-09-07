@@ -1,0 +1,26 @@
+@font-face {
+font-family: "iconfont";
+font-display: swap;
+src: url("D://Front/2025/Projects/SKIF/src/assets/svgicons/preview/iconfont.woff2?cee62ca5f8db0866f0f73110a1889fa5") format("woff2");
+}
+[class*="--icon-"]::before {
+font-family: iconfont;
+}
+[class*="--icon-wa"]::before {
+content: "\f101";
+}
+[class*="--icon-vk"]::before {
+content: "\f102";
+}
+[class*="--icon-tg"]::before {
+content: "\f103";
+}
+[class*="--icon-arrow-right"]::before {
+content: "\f104";
+}
+[class*="--icon-arrow-left"]::before {
+content: "\f105";
+}
+[class*="--icon-arrow-diagonal"]::before {
+content: "\f106";
+}
